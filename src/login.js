@@ -13,10 +13,10 @@ async function login() {
 
     // Enter username
     console.log("link open")
-    await driver.findElement(By.name("session_key")).sendKeys("diohustles@gmail.com");
+    await driver.findElement(By.name("session_key")).sendKeys("your-mail@gmail.com");
     console.log("email done")
     // Enter password
-    await driver.findElement(By.name("session_password")).sendKeys("potatochips");
+    await driver.findElement(By.name("session_password")).sendKeys("enter-password");
     console.log("password done")
 
     // Click login button
@@ -31,7 +31,7 @@ async function login() {
     //image load
 
     await driver.sleep(2000)
-    await driver.get("https://www.linkedin.com/in/alicewang2023/");
+    await driver.get("https://www.linkedin.com/in/random_user/");
     console.log("got site")
     await driver.sleep(5000)
     const imageElement = await driver.findElement(By.className("qNKhNVMFbSrHPhiAimJsXdqhPeClfrYagd"));
